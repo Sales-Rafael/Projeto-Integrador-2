@@ -1,0 +1,14 @@
+SecaoLocal,local,umidade_do_ar,temperatura_ambiente,temp_agua,ph,ntu,lat,long,contraste_termico,indicador_umidade,sensacao_termica
+Predio 1,Torneira de fora do predio 1,51.1,30.7,25.7,9.31,0,-19.6739725,-43.2126641,-5.0,Muito Úmido,32.2
+Anexo 3,Banheiro masculino anexo 3,44.8,32.6,24.0,10.3,0,-19.6729114,-43.2118048,-8.6,Muito Úmido,33.1
+Anexo 3,Laboratorio de quimica anexo 3,39.6,33.5,25.2,10.8,0,-19.6729547,-43.2120804,-8.3,Muito Úmido,33.6
+Predio 2,Bebedouro predio 2 torre 1 1 andar,69.5,24.9,11.0,0.2,0,-19.6748543,-43.2120817,-13.9,Muito Úmido,26.8
+Lago,Lago 1,46.6,33.5,27.0,10.4,0,-19.6704262,-43.2084520,-6.5,Muito Úmido,33.6
+Lago,Lago 2,55.3,32.9,27.3,10.5,0,-19.6698266,-43.2088014,-5.6,Muito Úmido,32.9
+Lago,Lago 3,48.2,33.1,26.9,10.3,0,-19.6697581,-43.2090149,-6.2,Muito Úmido,33.2
+Predio 2,Banheiro FEM torre 1 prédio 2,58,27.2,24.4,8.3,0,-19.6748543,-43.2120817,-2.8,Faixa Ideal,28.6
+Predio 2,Banheiro FEM torre 3 prédio 2,58.4,27.5,24.6,9.43,0,-19.6742169,-43.2121099,-2.9,Muito Úmido,28.9
+Anexo 3,Copo com água e terra,56.6,24.3,21.4,10.3,539.27,-19.6753610,-43.2129732,-2.9,Muito Úmido,26.4
+Predio 1,Banheiro cadeirante prédio 1 primeiro andar,65.3,26.2,23.5,8.82,0,-19.6737983,-43.2125913,-2.7,Muito Úmido,28.0
+Predio 1,Torneira próximo ao prédio 1,57.6,27.5,22.8,6.9,0,-19.6740644,-43.2126178,-4.7,Muito Úmido,28.3
+Predio 1,Banheiro PCD prédio 2 torre 1,56.8,24.5,23.0,7.12,0,-19.6748543,-43.2120813,-1.5,Muito Úmido,26.4
